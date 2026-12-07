@@ -1,5 +1,8 @@
 # ISO 8583 & COBOL COMP-3 Inspector
 
+> **1-Click Downloads (1.0.0):** [VS Code .vsix Extension](https://github.com/digbijoylabs/iso8583-comp3-inspector/releases/download/v1.0.0/iso8583-comp3-inspector-1.0.0.vsix) · [Node CLI .tgz](https://github.com/digbijoylabs/iso8583-comp3-inspector/releases/download/v1.0.0/digbijoylabs-payment-inspector-1.0.0.tgz) · [Free Payments & Mainframe Debug Manual](https://github.com/digbijoylabs/iso8583-comp3-inspector/releases/tag/v1.0.0)
+
+
 **Zero-dependency payment rail & mainframe inspection toolkit** — Node.js ESM library & CLI (`@digbijoylabs/payment-inspector`), Python PyPI package (`digbijoy-payment-inspector`), and VS Code extension (`digbijoylabs.iso8583-comp3-inspector`).
 
 **Author:** Jay Thorne — Digbijoy Labs (`contact@digbijoylabs.com`)  
