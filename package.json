@@ -1,0 +1,48 @@
+{
+  "name": "@digbijoylabs/payment-inspector",
+  "version": "1.0.0",
+  "description": "Zero-dependency ISO 8583 bitmap/DE39 inspector, IBM COBOL COMP-3 packed-decimal codec, and IBM Z Rolling 4-Hour Average (4HRA) MSU estimator by Jay Thorne (Digbijoy Labs).",
+  "type": "module",
+  "main": "./core/inspector.mjs",
+  "exports": {
+    ".": "./core/inspector.mjs"
+  },
+  "bin": {
+    "payment-inspector": "./cli/bin.mjs"
+  },
+  "files": [
+    "core/",
+    "cli/",
+    "README.md",
+    "LICENSE",
+    "CITATION.cff"
+  ],
+  "scripts": {
+    "test": "node --test tests/inspector.test.mjs",
+    "cli": "node cli/bin.mjs"
+  },
+  "keywords": [
+    "iso8583",
+    "cobol",
+    "comp-3",
+    "packed-decimal",
+    "payments",
+    "fintech",
+    "mainframe",
+    "ibm-z",
+    "4hra",
+    "msu",
+    "de39",
+    "idempotency"
+  ],
+  "author": "Jay Thorne <contact@digbijoylabs.com> (https://digbijoylabs.com/)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/digbijoylabs/iso8583-comp3-inspector"
+  },
+  "homepage": "https://digbijoylabs.com/"
+}

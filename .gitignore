@@ -1,0 +1,9 @@
+node_modules/
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+*.vsix
+.DS_Store
+.env

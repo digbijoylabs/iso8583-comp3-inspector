@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this inspector library, CLI, or VS Code extension in production tooling, research, or teaching, please cite it using the metadata below."
+title: "ISO 8583 & COBOL COMP-3 Inspector: Zero-Dependency Payment Rail & Mainframe Toolkit"
+type: software
+version: "1.0.0"
+date-released: "2026-12-07"
+authors:
+  - family-names: "Thorne"
+    given-names: "Jay"
+    affiliation: "Digbijoy Labs"
+contact:
+  - name: "Digbijoy Labs"
+    email: "contact@digbijoylabs.com"
+    website: "https://digbijoylabs.com/"
+license: "MIT"
+repository-code: "https://github.com/digbijoylabs/iso8583-comp3-inspector"
+url: "https://digbijoylabs.com/"
+keywords:
+  - iso8583
+  - cobol
+  - comp-3
+  - packed-decimal
+  - payments
+  - mainframe
+  - ibm-z
+  - 4hra-msu
+  - idempotency
+references:
+  - type: book
+    title: "The Physics of Payments"
+    authors:
+      - family-names: "Thorne"
+        given-names: "Jay"
+    publisher:
+      name: "Digbijoy Labs"
+    year: 2026
+    url: "https://digbijoylabs.com/"
+  - type: book
+    title: "The Iron–Silicon Bridge"
+    authors:
+      - family-names: "Thorne"
+        given-names: "Jay"
+    publisher:
+      name: "Digbijoy Labs"
+    year: 2026
+    url: "https://digbijoylabs.com/"

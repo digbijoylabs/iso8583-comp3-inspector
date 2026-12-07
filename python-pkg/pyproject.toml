@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "digbijoy-payment-inspector"
+version = "1.0.0"
+description = "Zero-dependency ISO 8583 bitmap/DE39 inspector, IBM COBOL COMP-3 packed-decimal codec (Decimal-exact), and IBM Z 4HRA MSU estimator by Jay Thorne (Digbijoy Labs)."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Jay Thorne", email = "contact@digbijoylabs.com" },
+]
+keywords = [
+  "iso8583",
+  "cobol",
+  "comp-3",
+  "packed-decimal",
+  "payments",
+  "fintech",
+  "mainframe",
+  "ibm-z",
+  "4hra",
+  "msu",
+  "de39",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Office/Business :: Financial",
+  "Topic :: Software Development :: Libraries",
+]
+dependencies = []
+
+[project.scripts]
+payment-inspector = "digbijoy_payment_inspector.cli:main"
+
+[project.urls]
+Homepage = "https://digbijoylabs.com/"
+Repository = "https://github.com/digbijoylabs/iso8583-comp3-inspector"
+
+[tool.setuptools.packages.find]
+where = ["src"]

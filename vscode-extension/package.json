@@ -1,0 +1,56 @@
+{
+  "name": "iso8583-comp3-inspector",
+  "displayName": "ISO 8583 & COBOL COMP-3 Inspector (Jay Thorne)",
+  "description": "Zero-dependency ISO 8583 hex bitmap parser, DE 39 response code & retry-safety lookup, and IBM COBOL COMP-3 packed-decimal decoder for payment and mainframe engineers.",
+  "version": "1.0.0",
+  "publisher": "digbijoylabs",
+  "license": "MIT",
+  "author": {
+    "name": "Jay Thorne (Digbijoy Labs)",
+    "email": "contact@digbijoylabs.com",
+    "url": "https://digbijoylabs.com/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/digbijoylabs/iso8583-comp3-inspector"
+  },
+  "homepage": "https://digbijoylabs.com/",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Debuggers",
+    "Formatters",
+    "Other"
+  ],
+  "keywords": [
+    "iso8583",
+    "cobol",
+    "comp-3",
+    "packed-decimal",
+    "payments",
+    "mainframe",
+    "de39",
+    "bitmap"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "paymentInspector.decodeComp3Selection",
+        "title": "ISO 8583 / COMP-3: Decode Selected COBOL COMP-3 Hex"
+      },
+      {
+        "command": "paymentInspector.parseIso8583Bitmap",
+        "title": "ISO 8583 / COMP-3: Parse ISO 8583 Hex Bitmap"
+      },
+      {
+        "command": "paymentInspector.lookupIso8583Code",
+        "title": "ISO 8583 / COMP-3: Lookup ISO 8583 DE 39 Response Code"
+      }
+    ]
+  }
+}
